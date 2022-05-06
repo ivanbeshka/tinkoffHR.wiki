@@ -16,4 +16,3 @@
 *     fio=Иванов Александр Александрович, 
 *     email=this_is_employee@gmail.com, 
 *     status=Работаю
-
